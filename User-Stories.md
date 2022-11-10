@@ -36,29 +36,28 @@
     * I can log out of my account and be redirected to a the landing page.
       * So that I can easily log out to keep my information secure.
 
-## Song/Playlists
-* As a logged in user, I want to be able to listen to music while navigating the site
-  * While listening to the song, I want to be able to add it to a playlist
-* As a logged in user, I want the ability to create playlists and add music to them
-  * When a playlist is created, I want to be redirected to the new playlist at "/playlist/:playlistId"
-* As a logged in user, I want the ability to remove playlists I created, as well as remove music from playlists.
-* As a logged in user, I should have the ability to edit my playlist name/image/description
-* As a logged out user, I want to be able to see playlists
+## Portfolios
+* As a logged in user, I want to be able to create a portfolio
+  * When a portfolio is created, I should be able to upload pictures to the portfolio
+  * When a portfolio is created, we should be redirected to that portfolio
+* As a logged in user, I want the ability to edit my portfolio as well as delete when I want
+* As a logged out user, I should have the ability to see other portfolios on the main page and click into them
+  * When a portfolio is clicked, we will be redirected to "/gallery/:portfolioId
+* As a user when I navigate to someone's profile, I should be able to see their projects as well as their total likes
 
-## Search
-* As both a logged in and logged out user, I should have the ability to use the search functionality to look up music and playlists.
-* Search results should be filtered by category for both logged in and logged out users.
+## Comments
+* As both a logged in and logged out user, I should have the ability to see comments on portfolios.
+* As a logged in user, I should be able to leave comments on other peoples portfolios, as well as my own.
+* As a logged in user, we should be able to delete our comments created as well as edit them.
 
-## Continuous Play While Navigating Site
-* As a logged in user, I should have the ability to play music within the music player.
-* Music should be continuous as user navigates the site until a new song is played.
-* Logged out users should not have the ability to play music.
-* Logged in users should have the ability to queue up music that will play when prior song ends.
+## Likes
+* As a logged in user, I should have the ability to leave a like on portfolios and leave a like on my own portfolio.
+* As a logged in user, I should be able to unlike a portfolio when needed.
+* As a logged out user, I should be able to see other likes on portfolios but not leave a like.
 
-## Following Playlists/Friending Users
+## Follows
 * Logged in users will have the ability to follow other users
-* Logged in users will have a profile page with a follow button
+* Logged in users will have a profile page with a follow button as well as a follow button on portfolios
 * Both logged in and logged out users can see user profiles
   * But only logged in users have the ability to follow
-* Logged in users can follow playlists created by other users as well as playlists created by Clarify
-* Logged in users can unfollow playlists as well as unfriend other users
+* Logged in users can unfollow other users
