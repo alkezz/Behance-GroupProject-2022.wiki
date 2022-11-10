@@ -1,35 +1,31 @@
 # MVP List
 
-Clarify, a Spotify clone, that allows users to create playlists, follow users, as well as listen to music!
+Enhance, a Behance clone, that allows users to create portfolios for their art, follow users, like portfolios, and leave comments!
 
 ## 1. New account creation, log in, log out, and guest/demo login
 
 * Users can sign up, log in, and log out.
 * Users can use a demo log in to try the site.
-* Users can't use certain features without logging in (such as listening to music, creating playlists and following users).
+* Users can't use certain features without logging in (such as follow users, leave likes, and leave comments).
 * Logged out users are directed to the landing page.
 
-## 2. Song/Playlists
+## 2. Portfolios (Full CRUD)
 
-* Logged in users can create playlists.
-* Logged in users can edit their playlists as well as delete them.
-* Logged in users will enable playback of music
-* Both logged in and logged out users can see other user's playlists
+* Logged in users can create portfolios.
+* Logged in users can edit their portfolios as well as delete them.
+* Both logged in and logged out users can see other user's portfolios.
 
-## 3. Search
+## 3. Comments (Full CRUD)
 
-* Both logged in and logged out users can use the search functionality
-* Search results will be filtered by category
+* Only logged in users are able to leave comments when viewing portfolios.
+* Logged in users can edit their comments and delete at will.
 
-## 4. Continuous Playback While Navigating Site
+## 4. Likes (Partial CRUD)
 
-* Logged in users can listen to music which will continuously play while navigating site
-* When listening to a playlist, once the song is finished, it should play the next song in the playlist
-* Can add and remove songs in song queue 
+* Logged in users can leave likes on portfolios.
+* Logged in users can unlike portfolios.
 
-## 5. Following Playlists/Friending Users
+## 5. Follows (Partial CRUD)
 
 * Logged in users can follow other users.
-* Logged in users can follow playlists created by users or Clarify itself.
-* Logged out users can see other playlists but can not play them.
-* Logged in users can remove a friend as well as unfollow a playlist.
+* Logged in users can unfollow other users as well.
