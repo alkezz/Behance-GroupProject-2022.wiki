@@ -1,4 +1,4 @@
-Welcome to the Spotify-GroupProject-2022 wiki!
+Welcome to the Behance-GroupProject-2022 wiki!
 
 [DB Schema](https://github.com/alkezz/Spotify-GroupProject-2022/wiki/DB-Schema)
 
